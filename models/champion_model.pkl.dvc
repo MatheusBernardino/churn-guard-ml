@@ -1,0 +1,5 @@
+outs:
+- md5: bba540b0f007a55f0237a288f27a939f
+  size: 688096
+  hash: md5
+  path: champion_model.pkl

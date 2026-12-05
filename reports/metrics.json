@@ -1,0 +1,33 @@
+{
+  "model_name": "GBC",
+  "dataset_id": "telco-churn-v1",
+  "protocolo": "Split estratificado 80/20 fixo + StratifiedKFold(5)",
+  "random_state": 42,
+  "accuracy_score": 0.7668798862828714,
+  "roc_auc_score": 0.8347099202261208,
+  "f1_score": 0.6067146282973621,
+  "precision_score": 0.55,
+  "recall_score": 0.6764705882352942,
+  "matthews_corrcoef": 0.4483478224784776,
+  "brier_score_loss": 0.1506167337707184,
+  "confusion_matrix": [
+    [
+      826,
+      207
+    ],
+    [
+      121,
+      253
+    ]
+  ],
+  "por_classe": {
+    "0_retido(nao cancelou)": {
+      "recall": 0.7996127783155856,
+      "suporte": 1033
+    },
+    "1_churn": {
+      "recall": 0.6764705882352942,
+      "suporte": 374
+    }
+  }
+}
