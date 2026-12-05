@@ -30,8 +30,4 @@ Thumbs.db
 # Logs
 *.log
 
-# Artefatos pesados gerenciados pelo DVC
-/data/raw/*.csv
-/data/interim/*.parquet
-/data/processed/*.parquet
-/models/*.pkl
+
