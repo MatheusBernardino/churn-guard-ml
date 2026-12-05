@@ -30,7 +30,7 @@ churn-guard-ml/
 
 ### 1. Instalação das dependências
 ```bash
-poetry install --with dev
+poetry install --extras dev
 ```
 
 ### 2. Módulo 1 — Pipeline de Dados
@@ -43,11 +43,16 @@ poetry run python -m churn_ml.data.pipeline
 poetry run python -m churn_ml.model.pipeline
 ```
 
-### 4. Módulo 3 — Serviço (API REST)
+### 4. Módulo 3 — Serviço (API REST e Demonstração)
+Certifique-se de que o modelo `models/champion_model.pkl` já existe (gerado no passo 3 ou restaurado com `poetry run dvc pull`) e inicie o servidor da API:
+
 ```bash
 poetry run uvicorn churn_ml.service.api:app --reload --port 8000
 ```
-Acesse a documentação interativa em `http://127.0.0.1:8000/docs`.
+
+Com o servidor rodando nesse terminal, você pode testar a API de duas formas:
+- **Swagger UI (interativo no navegador):** acesse `http://127.0.0.1:8000/docs`.
+- **Notebook cliente de demonstração:** abra e execute todas as células de `notebooks/02_api_demo.ipynb` (ele envia requisições `GET /health` e `POST /predict` para `http://127.0.0.1:8000`).
 
 ### 5. Testes Automatizados
 ```bash
