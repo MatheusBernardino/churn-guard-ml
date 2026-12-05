@@ -1,6 +1,9 @@
 from pathlib import Path
+
 import requests
+
 from churn_ml.config import RAW_DATA_PATH, RAW_DATA_URL
+
 
 def extract_raw_data(output_path: Path = RAW_DATA_PATH, url: str = RAW_DATA_URL) -> Path:
     """
