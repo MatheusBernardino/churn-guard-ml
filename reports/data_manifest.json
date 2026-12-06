@@ -1,0 +1,12 @@
+{
+  "dataset_id": "telco-churn-v1",
+  "raw_rows": 7043,
+  "processed_rows": 7032,
+  "removed_rows": 11,
+  "churn_distribution": {
+    "0": 5163,
+    "1": 1869
+  },
+  "processed_file": "data\\processed\\telco_clean.parquet",
+  "processed_sha256": "588ffe5c860b9e666213b7a72c793e9711a73e44babdd0eb4693eebdbb98872e"
+}

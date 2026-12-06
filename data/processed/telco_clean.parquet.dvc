@@ -1,0 +1,5 @@
+outs:
+- md5: 8da0cf2ada34ce9e8ae2d38ac459fae6
+  size: 104026
+  hash: md5
+  path: telco_clean.parquet
