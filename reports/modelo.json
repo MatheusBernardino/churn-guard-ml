@@ -1,0 +1,18 @@
+{
+  "model_name": "GBC",
+  "run_id": "10972e37-bb8d-4183-a21f-a89dd2023fa8",
+  "git_commit": "f74a76ddc6b3a7663e0ec507f104facc23711413",
+  "dataset_id": "telco-churn-v1",
+  "dataset_sha256": "588ffe5c860b9e666213b7a72c793e9711a73e44babdd0eb4693eebdbb98872e",
+  "artifact_path": "models\\champion_model.pkl",
+  "artifact_sha256": "d8693fab7a0bf165048eb7ddd3be8c2b7b9db199d465ecdeb5c7e527aa89ca29",
+  "best_params": {
+    "clf__learning_rate": 0.1,
+    "clf__max_depth": 3,
+    "clf__n_estimators": 100
+  },
+  "ambiente": {
+    "python": "3.12.10",
+    "plataforma": "Windows-11-10.0.26300-SP0"
+  }
+}
