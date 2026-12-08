@@ -71,11 +71,13 @@ Todos os 4 candidatos foram avaliados sobre a mesma partição estratificada de 
 
 ```text
 churn-guard-ml/
+├── .dvc/                      # Configuração do DVC e remoto local (../dvc-storage)
+├── .dvcignore                 # Padrões ignorados pelo DVC
 ├── .github/workflows/ci.yml   # CI no GitHub Actions (ruff + pytest)
 ├── data/
-│   ├── raw/                   # CSV bruto imutável (versionado via DVC)
-│   └── processed/             # Dataset limpo em .parquet (versionado via DVC)
-├── models/                    # Modelo campeão .pkl (versionado via DVC)
+│   ├── raw/                   # CSV bruto imutável (telco_churn_raw.csv.dvc)
+│   └── processed/             # Dataset limpo em .parquet (telco_clean.parquet.dvc)
+├── models/                    # Modelo campeão .pkl (champion_model.pkl.dvc)
 ├── notebooks/
 │   ├── 01_eda.ipynb           # Análise Exploratória de Dados
 │   └── 02_api_demo.ipynb      # Cliente de demonstração ao vivo da API
@@ -131,4 +133,11 @@ Com o servidor rodando, você pode testar de duas formas:
 ```bash
 poetry run ruff check src tests
 poetry run pytest -v
+```
+
+### 6. Versionamento de Dados e Modelos (DVC)
+Os artefatos de dados (`data/raw/telco_churn_raw.csv`, `data/processed/telco_clean.parquet`) e o binário do modelo campeão (`models/champion_model.pkl`) são rastreados via DVC no remoto configurado em `.dvc/config`, vinculados às tags Git `dados-v1` e `modelo-v1`:
+```bash
+poetry run dvc status
+poetry run dvc pull
 ```
